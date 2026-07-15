@@ -1,0 +1,14 @@
+name: Bug report
+description: Report a reproducible problem
+labels: [bug]
+body:
+  - type: textarea
+    attributes:
+      label: What happened?
+      description: Include steps, expected behavior, and actual behavior.
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Environment
+      placeholder: Codex version, OS, Python version
