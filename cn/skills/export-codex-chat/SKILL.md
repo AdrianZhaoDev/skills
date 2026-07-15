@@ -8,10 +8,10 @@ description: 将当前 Codex 线程导出为 UTF-8 Markdown 对话记录，清�
 使用随附 Python 脚本导出触发此技能的线程：
 
 ```powershell
-py -3 "<skill-directory>\scripts\export_current_thread.py" --topic "<当前模型概括的主题词条>"
+py -3 "<repository-root>\skills\export-codex-chat\scripts\export_current_thread.py" --topic "<当前模型概括的主题词条>"
 ```
 
-执行前先检查目标机器是否有 Python 3.9+（`py -3` 或 `python`）。如果没有可用 Python 环境，立即报错“未检测到可用的 Python 3.9+，请先安装 Python 后重试”并终止，不进入导出流程。先由当前模型阅读本线程第一条可见用户消息，概括一个简短、准确的中文主题词条（建议 2 至 12 个字），再将结果填入 `--topic`。不要用关键词拼接或照抄首句；Python 脚本不负责主题总结，只负责清理文件名和追加时间。然后将 `<skill-directory>` 替换为本技能目录。脚本通过 `CODEX_THREAD_ID` 和会话中的 `session_meta` 记录选择当前线程。存在线程 ID 时，不要仅按文件修改时间猜测最新 rollout 文件。
+执行前先检查目标机器是否有 Python 3.9+（`py -3` 或 `python`）。如果没有可用 Python 环境，立即报错“未检测到可用的 Python 3.9+，请先安装 Python 后重试”并终止，不进入导出流程。先由当前模型阅读本线程第一条可见用户消息，概括一个简短、准确的中文主题词条（建议 2 至 12 个字），再将结果填入 `--topic`。不要用关键词拼接或照抄首句；Python 脚本不负责主题总结，只负责清理文件名和追加时间。将 `<repository-root>` 替换为克隆仓库的根目录。脚本通过 `CODEX_THREAD_ID` 和会话中的 `session_meta` 记录选择当前线程。存在线程 ID 时，不要仅按文件修改时间猜测最新 rollout 文件。
 
 ## AI 与脚本分工
 

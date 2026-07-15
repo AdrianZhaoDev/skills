@@ -5,7 +5,7 @@ Export the current Codex conversation into a portable UTF-8 Markdown transcript 
 ## Files
 
 - [SKILL.md](SKILL.md): English active Codex skill definition.
-- [SKILL.zh-CN.md](SKILL.zh-CN.md): Chinese reference copy.
+- [Chinese reference copy](../../cn/skills/export-codex-chat/SKILL.md).
 - [scripts/export_current_thread.py](scripts/export_current_thread.py): standard-library-only exporter.
 
 ## Requirements
@@ -20,4 +20,4 @@ py -3 .\scripts\export_current_thread.py --topic "会话导出"
 
 The topic is intentionally supplied by the active AI, not inferred by the script.
 
-[中文说明](README.zh-CN.md)
+[中文说明](../../cn/skills/export-codex-chat/README.md)
